@@ -1,0 +1,25 @@
+ <div class="col-lg-12">
+
+                        <div class="widget-next-match">
+                            <table class="table custom-table">
+                                <thead>
+                                    <tr>
+                                        <th>Id</th>
+                                        <th> name </th>
+                                        <th> owner</th>
+                                        <th>Fondation </th>
+                                        
+                                        
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr *ngFor = "let obj of teamsTab">
+                                        <td>{{obj.id}}</td>
+                                        <td>{{obj.name}}</td>
+                                        <td>{{obj.owner}}</td>
+                                        <td>{{obj.fondation}}</td>
+                                        
+                                    </tr>
+                                    </tbody>
+                                    </table></div>
+  </div>
